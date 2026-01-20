@@ -1,0 +1,5 @@
+env:
+  - variable: PAYSTACK_SECRET
+    secret: paystack-secret
+  - variable: GEMINI_API_KEY
+    secret: gemini-api-key
